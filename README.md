@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:18181B,100:27272A&height=210&section=header&text=Varun%20Singh&fontSize=54&fontColor=FAFAFA&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Forward%20Deployed%20Engineer&descSize=16&descAlignY=60&descColor=A1A1AA&animation=fadeIn" width="100%" alt="Varun Singh — AI Engineer" />
 
   <a href="https://varun-singh-portfolio.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1000&color=E4E4E7&center=true&vCenter=true&width=720&lines=Building+agentic+AI+systems+%E2%80%94+RAG%2C+MCP+%26+tool-using+agents;Python+%E2%80%A2+TypeScript+%E2%80%A2+React+%E2%80%A2+FastAPI+%E2%80%A2+pgvector;72-question+RAG+eval%3A+100%25+Recall%405+%26+100%25+faithfulness" alt="Building agentic AI systems with RAG, MCP, and tool-using agents" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1000&color=E4E4E7&center=true&vCenter=true&width=720&lines=Building+agentic+AI+systems+%E2%80%94+RAG%2C+MCP+%26+tool-using+agents;Python+%E2%80%A2+TypeScript+%E2%80%A2+React+%E2%80%A2+FastAPI+%E2%80%A2+Pyodide+WASM;Data+Chaos+Lab%3A+1%2C140+Pyodide+sandbox+trials+on+frozen+seeds;72-question+RAG+eval%3A+100%25+Recall%405+%26+100%25+faithfulness" alt="Building agentic AI systems with RAG, MCP, and tool-using agents" />
   </a>
 
   <p>
