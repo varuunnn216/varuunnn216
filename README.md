@@ -92,7 +92,7 @@ Software engineer with 3+ years of experience in full-stack development, buildin
 
 - **AI / Agents:** RAG pipelines, hybrid retrieval (RRF), cross-encoder reranking, MCP tool servers, LLM evaluation harnesses, Gemini / Groq / Cerebras / Anthropic APIs
 - **Backend:** Python (FastAPI), Node.js (Express), Rust (Warp), REST & SSE streaming
-- **Frontend:** TypeScript, React, Next.js, Angular, Tailwind CSS, D3.js, Vitest
+- **Frontend:** TypeScript, React, Next.js, Angular, Tailwind CSS, D3.js, Pyodide (WebAssembly), Vitest, Playwright
 - **Data & Infra:** PostgreSQL (`pgvector`), Redis, Docker, AWS, GitHub Actions, GitLab CI/CD, Vercel
 
 ---
