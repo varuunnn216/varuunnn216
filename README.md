@@ -30,6 +30,16 @@ Software engineer with 3+ years of experience in full-stack development, buildin
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/varuunnn216/data-chaos-lab">Data Chaos Lab</a></h3>
+      <p>
+        <a href="https://data-chaos-lab.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-Vercel-18181B?style=flat-square&logo=vercel&logoColor=FAFAFA" alt="Live Demo" /></a>
+        <a href="https://github.com/varuunnn216/data-chaos-lab"><img src="https://img.shields.io/badge/Source-GitHub-18181B?style=flat-square&logo=github&logoColor=FAFAFA" alt="GitHub Repo" /></a>
+      </p>
+      <p>
+        In-browser data-cleaning benchmark powered by <strong>Pyodide (WebAssembly)</strong>, <strong>React + TypeScript</strong>, and <strong>pandas</strong>: injects deterministic, ledger-tracked corruptions into synthetic tables and scores cleaners in an isolated Web Worker on <strong>Cell Repair F1</strong>, collateral damage, and idempotency (<strong>1,140 sandbox trials</strong> across <strong>180 frozen cases</strong>).
+      </p>
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/varuunnn216/rag-eval-service">RAG Service with Evaluation Harness</a></h3>
       <p>
         <a href="https://rag-eval-service.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-Vercel-18181B?style=flat-square&logo=vercel&logoColor=FAFAFA" alt="Live Demo" /></a>
@@ -39,6 +49,8 @@ Software engineer with 3+ years of experience in full-stack development, buildin
         Production-grade <strong>FastAPI + pgvector</strong> RAG service combining dense vector search and sparse <code>tsvector</code> via Reciprocal Rank Fusion, local cross-encoder reranking, verifiable inline <code>[n]</code> citations, and a 72-question evaluation harness (<strong>100% Recall@5</strong>, <strong>100% faithfulness</strong>, <strong>92.3% abstention accuracy</strong>).
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/varuunnn216/sdlc-agent-orchestrator">SDLC Agent Orchestrator</a></h3>
       <p>
@@ -49,12 +61,21 @@ Software engineer with 3+ years of experience in full-stack development, buildin
         Autonomous SDLC agent that picks backlog tickets, plans and edits a <strong>React + TypeScript</strong> storefront through scoped <strong>MCP tools</strong>, verifies changes with Vitest, and pauses at a human-in-the-loop approval gate before committing or opening a PR.
       </p>
     </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/varuunnn216/Scientific-Dashboard">Scientific Compound Data Explorer</a></h3>
+      <p>
+        <a href="https://scientific-dashboard-ui.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-Vercel-18181B?style=flat-square&logo=vercel&logoColor=FAFAFA" alt="Live Demo" /></a>
+        <a href="https://github.com/varuunnn216/Scientific-Dashboard"><img src="https://img.shields.io/badge/Source-GitHub-18181B?style=flat-square&logo=github&logoColor=FAFAFA" alt="GitHub Repo" /></a>
+      </p>
+      <p>
+        Full-stack scientific compound explorer built with <strong>React, TypeScript, D3.js, FastAPI, and PostgreSQL</strong> — interactive scatter plots, binding-affinity charts, Vitest tests, and Storybook components.
+      </p>
+    </td>
   </tr>
 </table>
 
 ### Other Projects
 
-- **[Scientific-Dashboard](https://github.com/varuunnn216/Scientific-Dashboard)** — Full-stack scientific compound explorer built with React, TypeScript, D3.js, FastAPI, PostgreSQL, Vitest, and Storybook ([Live](https://scientific-dashboard-ui.vercel.app/)).
 - **[Infinity-Plus](https://github.com/varuunnn216/Infinity-Plus)** — Production Next.js & Tailwind CSS pharmacy web app with prescription upload and order workflows ([Live](https://infinity-plus-tau.vercel.app)).
 - **[url_shortener](https://github.com/varuunnn216/url_shortener)** — Fast URL shortener CLI and HTTP server written in Rust and Warp.
 - **[Self-Driving-RC-Car](https://github.com/varuunnn216/Self-Driving-RC-Car)** — Autonomous RC vehicle using Python, OpenCV, reinforcement learning, and Raspberry Pi.
