@@ -9,6 +9,9 @@
     <a href="https://varun-singh-portfolio.vercel.app/">
       <img src="https://img.shields.io/badge/Portfolio-varun--singh--portfolio.vercel.app-18181B?style=for-the-badge&logo=vercel&logoColor=FAFAFA" alt="Portfolio" />
     </a>
+    <a href="https://data-chaos-lab.vercel.app/">
+      <img src="https://img.shields.io/badge/Data_Chaos_Lab-Live_App-18181B?style=for-the-badge&logo=python&logoColor=CBF480" alt="Data Chaos Lab Live App" />
+    </a>
     <a href="https://linkedin.com/in/varuunnn216">
       <img src="https://img.shields.io/badge/LinkedIn-varuunnn216-18181B?style=for-the-badge&logo=linkedin&logoColor=FAFAFA" alt="LinkedIn" />
     </a>
