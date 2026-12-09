@@ -142,8 +142,12 @@ data_infra:  [PostgreSQL + pgvector, Redis, Docker, AWS, GitHub Actions, GitLab 
 ## `$ git log --stats`
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=varuunnn216&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=09090B&title_color=FAFAFA&text_color=A1A1AA&icon_color=CBF480&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=varuunnn216&layout=compact&langs_count=8&hide_border=true&bg_color=09090B&title_color=FAFAFA&text_color=A1A1AA" alt="Top languages" />
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" alt="Contribution graph" />
+</div>
+
+<div align="center">
+  <img height="170" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats" />
+  <img height="170" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most committed languages" />
 </div>
 
 <div align="center">
@@ -151,7 +155,7 @@ data_infra:  [PostgreSQL + pgvector, Redis, Docker, AWS, GitHub Actions, GitLab 
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=varuunnn216&bg_color=09090B&color=A1A1AA&line=CBF480&point=FAFAFA&area=true&area_color=CBF480&hide_border=true" width="100%" alt="Contribution graph" />
+  <img src="https://raw.githubusercontent.com/varuunnn216/varuunnn216/output/github-snake-dark.svg" width="100%" alt="Snake eating contributions" />
 </div>
 
 ---
