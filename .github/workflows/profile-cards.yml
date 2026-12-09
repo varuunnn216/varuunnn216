@@ -1,4 +1,4 @@
-name: Generate profile cards
+name: Generate contribution snake
 
 on:
   schedule:
@@ -12,17 +12,6 @@ permissions:
   contents: write
 
 jobs:
-  summary-cards:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: vn7n24fzkq/github-profile-summary-cards@release
-        env:
-          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
-        with:
-          USERNAME: ${{ github.repository_owner }}
-          BRANCH_NAME: main
-          UTC_OFFSET: 5.5
-
   snake:
     runs-on: ubuntu-latest
     steps:

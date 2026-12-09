@@ -142,15 +142,6 @@ data_infra:  [PostgreSQL + pgvector, Redis, Docker, AWS, GitHub Actions, GitLab 
 ## `$ git log --stats`
 
 <div align="center">
-  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" alt="Contribution graph" />
-</div>
-
-<div align="center">
-  <img height="170" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats" />
-  <img height="170" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most committed languages" />
-</div>
-
-<div align="center">
   <img src="https://streak-stats.demolab.com?user=varuunnn216&hide_border=true&background=09090B&ring=CBF480&fire=CBF480&currStreakLabel=FAFAFA&sideLabels=A1A1AA&currStreakNum=FAFAFA&sideNums=FAFAFA&dates=71717A&stroke=27272A" alt="GitHub streak" />
 </div>
 
