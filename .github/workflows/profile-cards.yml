@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "0 0 * * *"   # daily, 05:30 IST
   workflow_dispatch:       # lets you run it manually from the Actions tab
+  push:
+    branches: [main]
+    paths: [".github/workflows/profile-cards.yml"]   # run once right after this file changes
 
 permissions:
   contents: write
